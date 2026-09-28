@@ -1,0 +1,28 @@
+### USB
+ro.vendor.usb.pid_suffix=1F4
+
+### DISPLAY
+# Skip HDR Tone map on poplar (XZ1)
+sys.hwc_disable_hdr=1
+
+### RADIO
+ro.telephony.default_network=9
+
+##### Add values MiscTA #####
+# /system/etc/prop.default
+# poplar (XZ1) A15 values: ro.semc.version.sw=1307-7471, sw_variant from G8342 build
+# was GLOBALDS-LTE4D. This tree targets G8341 (single SIM); GLOBAL-LTE4A is used.
+ro.semc.version.sw=1307-7471
+ro.semc.version.sw_revision=47.2.A.11.228
+ro.semc.version.sw_variant=GLOBAL-LTE4A
+ro.semc.version.sw_type=user
+
+# /system/build.prop
+ro.semc.product.model=G8341
+ro.semc.version.fs=GENERIC
+ro.semc.version.fs_revision=47.2.A.11.228
+ro.semc.product.name=Xperia XZ1
+ro.semc.product.device=G83
+
+# 告訴 SurfaceFlinger 不要依賴 ConfigStore (如果支援的話)
+android.hardware.configstore.1.0-service=0

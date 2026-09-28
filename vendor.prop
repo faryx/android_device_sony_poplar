@@ -1,0 +1,20 @@
+# Bluetooth
+bluetooth.device.default_name=Xperia XZ1
+
+# Disable HDR
+vendor.display.hwc_disable_hdr=1
+
+# Radio
+persist.vendor.radio.block_allow_data=1
+
+ro.bpf.kver_override=4.9.0
+ro.incremental.enable=true
+
+# MiscTA (from A15 poplar vendor.prop)
+ro.semc.product.model=G8342
+ro.semc.version.fs=GENERIC
+ro.semc.version.fs_revision=47.2.A.11.228
+ro.semc.version.sw=1307-7471
+ro.semc.version.sw_revision=47.2.A.11.228
+ro.semc.version.sw_type=user
+ro.semc.version.sw_variant=GLOBALDS-LTE4D

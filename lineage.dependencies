@@ -1,0 +1,14 @@
+[
+  {
+    "repository": "android_kernel_sony_msm8998",
+    "target_path": "kernel/sony/msm8998"
+  },
+  {
+    "repository": "android_device_sony_yoshino-common",
+    "target_path": "device/sony/yoshino-common"
+  },
+  {
+    "repository": "android_vendor_sony_yoshino-common",
+    "target_path": "vendor/sony/yoshino-common"
+  }
+]
