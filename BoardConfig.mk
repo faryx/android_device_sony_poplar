@@ -42,3 +42,6 @@ TARGET_SCREEN_DENSITY := 430
 # Add device-specific ones
 TARGET_SYSTEM_PROP += $(DEVICE_PATH)/system.prop
 TARGET_VENDOR_PROP += $(DEVICE_PATH)/vendor.prop
+
+# Ensure stock /metadata directory exists on rootfs
+BOARD_ROOT_EXTRA_FOLDERS += metadata

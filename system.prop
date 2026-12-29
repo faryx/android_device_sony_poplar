@@ -18,3 +18,12 @@ ro.semc.version.fs=GENERIC
 ro.semc.version.fs_revision=47.2.A.11.228
 ro.semc.product.name=Xperia XZ1
 ro.semc.product.device=G83
+
+# ArrowOS-HK Extended Hardware Description
+ro.ext.maintainer=faryx
+ro.device.maintainer_link=https://t.me/labubuwashere
+ro.ext.model=G8341
+ro.ext.processor=Snapdragon 835
+ro.ext.battery=2700
+ro.ext.camera.front=13
+ro.ext.camera.rear=19
